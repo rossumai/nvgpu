@@ -9,7 +9,7 @@ interface with information about GPUs. This packages wraps it with an
 easier to use CLI and Python interface.
 
 It's a quick and dirty solution calling `nvidia-smi` and parsing its output.
-We can take one or more GPUs availabile for computation based on relative
+We can take one or more GPUs available for computation based on relative
 memory usage, ie. it is OK with Xorg taking a few MB.
 
 In addition we have a fancy table of GPU with more information taken by
@@ -134,7 +134,7 @@ Open the master in the web browser: http://node01:1080.
 
 ## Installing as a service
 
-On Ubuntu with `systemd` we can install the agents/master as as service to be
+On Ubuntu with `systemd` we can install the agents/master as service to be
 ran automatically on system start.
 
 ```bash
